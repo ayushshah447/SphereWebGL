@@ -29,7 +29,7 @@ export const ParticleTextWebGL: React.FC<Props> = ({
   });
 
   const frameCountRef = useRef(0);
-  const longPressTimer = useRef<NodeJS.Timeout>();
+  const longPressTimer = useRef<NodeJS.Timeout | null>(null);
   const [showReset, setShowReset] = useState(false);
 
   // Physics data
